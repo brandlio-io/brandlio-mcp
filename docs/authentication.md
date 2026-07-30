@@ -8,7 +8,7 @@ Brandlio MCP is a **remote** MCP server. Identity travels with each request as a
 The server endpoint is:
 
 ```
-https://mcp.brandlio.io/api/mcp
+https://mcp.brandlio.io
 ```
 
 ---
@@ -19,7 +19,7 @@ Brandlio implements OAuth 2.1 with **PKCE** and dynamic client registration via 
 
 **How to connect**
 
-1. Add `https://mcp.brandlio.io/api/mcp` as a custom/remote MCP server in your client.
+1. Add `https://mcp.brandlio.io` as a custom/remote MCP server in your client.
 2. When prompted, complete the browser sign‑in (email/password or Google).
 3. You're connected. Tokens refresh automatically; you won't need to repeat this often.
 
@@ -51,7 +51,7 @@ There are two ways to present a PAT:
 Send the token as a Bearer header to the standard endpoint:
 
 ```
-POST https://mcp.brandlio.io/api/mcp
+POST https://mcp.brandlio.io
 Authorization: Bearer blio_pat_xxxxxxxxxxxxxxxx
 ```
 
@@ -59,7 +59,7 @@ Authorization: Bearer blio_pat_xxxxxxxxxxxxxxxx
 For clients that only accept a plain URL (no custom headers), embed the token in the path:
 
 ```
-https://mcp.brandlio.io/api/mcp/t/blio_pat_xxxxxxxxxxxxxxxx
+https://mcp.brandlio.io/t/blio_pat_xxxxxxxxxxxxxxxx
 ```
 
 > [!WARNING]

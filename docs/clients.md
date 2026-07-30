@@ -3,7 +3,7 @@
 Brandlio MCP works with any client that speaks the Model Context Protocol. The connector URL is always the same:
 
 ```
-https://mcp.brandlio.io/api/mcp
+https://mcp.brandlio.io
 ```
 
 Most clients use **OAuth** — you'll complete a one‑time browser sign‑in the first time you connect. For clients that can't run an interactive OAuth flow, use a **Personal Access Token** (see [authentication](authentication.md)).
@@ -25,7 +25,7 @@ Most clients use **OAuth** — you'll complete a one‑time browser sign‑in th
 
 1. Open **Settings → Connectors**.
 2. Click **Add custom connector**.
-3. Paste `https://mcp.brandlio.io/api/mcp`.
+3. Paste `https://mcp.brandlio.io`.
 4. Click **Connect** and complete the browser sign‑in.
 5. Start a new conversation — Brandlio's tools are now available.
 
@@ -36,7 +36,7 @@ Most clients use **OAuth** — you'll complete a one‑time browser sign‑in th
 Add the server from your terminal:
 
 ```bash
-claude mcp add --transport http brandlio https://mcp.brandlio.io/api/mcp
+claude mcp add --transport http brandlio https://mcp.brandlio.io
 ```
 
 Then, inside Claude Code, run:
@@ -57,7 +57,7 @@ Add Brandlio to `~/.cursor/mcp.json` (global) or `.cursor/mcp.json` (per‑proje
 {
   "mcpServers": {
     "brandlio": {
-      "url": "https://mcp.brandlio.io/api/mcp"
+      "url": "https://mcp.brandlio.io"
     }
   }
 }
@@ -76,7 +76,7 @@ Create `.vscode/mcp.json` in your workspace:
   "servers": {
     "brandlio": {
       "type": "http",
-      "url": "https://mcp.brandlio.io/api/mcp"
+      "url": "https://mcp.brandlio.io"
     }
   }
 }
@@ -94,7 +94,7 @@ Add Brandlio as a remote MCP server in Windsurf's MCP configuration:
 {
   "mcpServers": {
     "brandlio": {
-      "serverUrl": "https://mcp.brandlio.io/api/mcp"
+      "serverUrl": "https://mcp.brandlio.io"
     }
   }
 }
@@ -111,7 +111,7 @@ Refresh the server list and complete the OAuth sign‑in when prompted.
 Add Brandlio as a **connector / custom MCP server** from ChatGPT's settings (requires a plan and workspace that support MCP connectors). Use:
 
 ```
-https://mcp.brandlio.io/api/mcp
+https://mcp.brandlio.io
 ```
 
 and complete the sign‑in. Once added, enable it for a conversation and ask away.
@@ -123,7 +123,7 @@ and complete the sign‑in. Once added, enable it for a conversation and ask awa
 Add Brandlio as an MCP server in your Gemini client configuration using the same URL:
 
 ```
-https://mcp.brandlio.io/api/mcp
+https://mcp.brandlio.io
 ```
 
 Gemini is a natural fit for the Google stack (Ads, Merchant Center, Search Console, GA4, YouTube) plus every other connected platform.
@@ -134,14 +134,14 @@ Gemini is a natural fit for the Google stack (Ads, Merchant Center, Search Conso
 
 Any MCP client can connect over streamable HTTP:
 
-- **Endpoint:** `https://mcp.brandlio.io/api/mcp`
+- **Endpoint:** `https://mcp.brandlio.io`
 - **Transport:** streamable HTTP
 - **Auth:** OAuth 2.1 (PKCE) **or** `Authorization: Bearer blio_pat_…`
 
 For clients that accept only a URL and no custom headers, use PAT URL mode:
 
 ```
-https://mcp.brandlio.io/api/mcp/t/blio_pat_xxxxxxxxxxxxxxxx
+https://mcp.brandlio.io/t/blio_pat_xxxxxxxxxxxxxxxx
 ```
 
 See [authentication](authentication.md) for the full details, discovery endpoints, and security guidance.
