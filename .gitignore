@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/mcp.json
+*.swp
+
+# Secrets — never commit tokens
+.env
+.env.*
+*.pat
+*secret*
+blio_pat_*
+
+# Node (if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+.cache/
