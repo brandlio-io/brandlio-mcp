@@ -203,9 +203,20 @@ Read more in [authentication → Security](docs/authentication.md#security).
 
 ## Pricing
 
-**Starting at $525/month · 30‑day free trial · 100 credits included.**
+Start free, upgrade when you need writes and more accounts. **All paid plans include a 30‑day free trial** (no card required for Free). Annual billing saves two months.
 
-Usage is credit‑based; check your balance any time by asking the assistant (`get_credit_balance`). See current plans at [brandlio.io](https://www.brandlio.io).
+| Plan | Price | Ad accounts | Data pulls | Write ops / mo | Support |
+|---|---|---|---|---|---|
+| **Free** | $0 forever | 2 | Limited (read‑only) | — | Community |
+| **Starter** | $49/mo | 5 | Unlimited | 50 | Email |
+| **Pro** | $99/mo | 15 | Unlimited | 200 | Email + chat |
+| **Business** | $199/mo | Unlimited | Unlimited | 500 | Priority |
+
+- **Write operations** are a single shared pool across every platform (creating/updating campaigns, adding negatives, pausing entities, and other changes). Read and reporting pulls are unlimited on paid plans.
+- **Credit add‑ons** (with rollover) are available on all paid plans: 500 credits ($25) · 2,000 ($80) · 10,000 ($300) · 50,000 ($1,000). Check your balance any time by asking the assistant (`get_credit_balance`).
+- **Full Platform** — from $299/mo — adds unlimited writes and Intelcore brand intelligence.
+
+See current plans and sign up at **[mcp.brandlio.io/pricing](https://mcp.brandlio.io/pricing)**.
 
 ---
 
@@ -251,4 +262,4 @@ Open your Brandlio dashboard and (re)connect that platform. The assistant will h
 
 ---
 
-<sub>Brandlio MCP is a product of Metrics Masters. Platform names and trademarks belong to their respective owners. See [LICENSE](LICENSE).</sub>
+<sub>Brandlio MCP is a Brandlio product. Platform names and trademarks belong to their respective owners. See [LICENSE](LICENSE).</sub>
