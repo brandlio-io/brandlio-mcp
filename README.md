@@ -7,7 +7,7 @@ Brandlio MCP is a remote [Model Context Protocol](https://modelcontextprotocol.i
 Under the hood it exposes **250+ tools across 20+ platforms** through a single secure endpoint, authenticated with **OAuth 2.1** (no per‑user URL secrets).
 
 ```
-https://mcp.brandlio.io
+https://mcp.brandlio.io/api/mcp
 ```
 
 > [!NOTE]
@@ -91,7 +91,7 @@ Full breakdown of what each integration exposes: [**connections →**](docs/conn
 2. **Connect your platforms** from the Brandlio dashboard (OAuth for most; API key for a few). Connect as many or as few as you like.
 3. **Add the connector** to your AI client using the URL below and complete the browser sign‑in when prompted:
    ```
-   https://mcp.brandlio.io
+   https://mcp.brandlio.io/api/mcp
    ```
 4. **Start asking.** Your live marketing data is now available in every conversation.
 
@@ -99,14 +99,14 @@ Full breakdown of what each integration exposes: [**connections →**](docs/conn
 
 ## Connect your AI client
 
-The connector URL is the same everywhere: **`https://mcp.brandlio.io`**. The first time you connect, you'll complete a one‑click browser OAuth sign‑in.
+The connector URL is the same everywhere: **`https://mcp.brandlio.io/api/mcp`**. The first time you connect, you'll complete a one‑click browser OAuth sign‑in.
 
 ### Claude (web & desktop)
 Settings → **Connectors** → **Add custom connector** → paste the URL → **Connect** and finish the sign‑in.
 
 ### Claude Code
 ```bash
-claude mcp add --transport http brandlio https://mcp.brandlio.io
+claude mcp add --transport http brandlio https://mcp.brandlio.io/api/mcp
 ```
 Then run `/mcp` inside Claude Code and authenticate in the browser.
 
@@ -116,7 +116,7 @@ Add to `~/.cursor/mcp.json` (or **Settings → MCP → Add**):
 {
   "mcpServers": {
     "brandlio": {
-      "url": "https://mcp.brandlio.io"
+      "url": "https://mcp.brandlio.io/api/mcp"
     }
   }
 }
@@ -129,7 +129,7 @@ Add to `.vscode/mcp.json`:
   "servers": {
     "brandlio": {
       "type": "http",
-      "url": "https://mcp.brandlio.io"
+      "url": "https://mcp.brandlio.io/api/mcp"
     }
   }
 }
@@ -148,9 +148,9 @@ Brandlio MCP supports two ways to connect:
 
 1. **OAuth 2.1 (recommended)** — PKCE‑based browser sign‑in. Nothing sensitive lives in your client config; you connect once and Brandlio manages token refresh. This is the right choice for Claude, Cursor, VS Code, and most clients.
 
-2. **Personal Access Token (PAT)** — for automation and clients that can't do interactive OAuth. Use it as a Bearer header against `https://mcp.brandlio.io`, or embed it in a URL for clients that only accept a plain URL:
+2. **Personal Access Token (PAT)** — for automation and clients that can't do interactive OAuth. Use it as a Bearer header against `https://mcp.brandlio.io/api/mcp`, or embed it in a URL for clients that only accept a plain URL:
    ```
-   https://mcp.brandlio.io/t/<your-token>
+   https://mcp.brandlio.io/api/mcp/t/<your-token>
    ```
    PATs can be **scoped to a single brand** and are rate‑limited and audit‑logged.
 
@@ -257,7 +257,7 @@ Open your Brandlio dashboard and (re)connect that platform. The assistant will h
 ## Support
 
 - 🌐 Website: **[brandlio.io](https://www.brandlio.io)**
-- 🔌 MCP endpoint: `https://mcp.brandlio.io`
+- 🔌 MCP endpoint: `https://mcp.brandlio.io/api/mcp`
 - 💬 In‑app: ask the assistant to `submit_feedback` to send us a note directly.
 
 ---
