@@ -1,0 +1,10 @@
+{
+  "name": "brandlio-mcp",
+  "version": "1.0.0",
+  "description": "Connect Google Ads, Meta, Amazon, Shopify, GA4 and more to Gemini CLI. Find why CTR, ROAS or sales dropped and fix it safely.",
+  "mcpServers": {
+    "brandlio": {
+      "httpUrl": "https://mcp.brandlio.io/api/mcp"
+    }
+  }
+}
